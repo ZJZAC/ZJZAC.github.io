@@ -345,6 +345,7 @@ Others
 
 
 # 🎖 Honors and Awards
+- *2025 & 2026* [World's Top 2% Scientists (Single-Year Impact)](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw), Stanford University & Elsevier, for two consecutive years (Subfield: Artificial Intelligence & Image Processing, Top 1%).
 - *2026.08* 🏅 Champion (1st Place) of both the Preliminary (Phase 1, white-box) and Final (Phase 2, overall) phases, [LifeGenIP Challenge: Unlearnable Videos against Diffusion-based Customization @ ECCV 2026](https://github.com/tmllab/ECCV26_LifeGenIP_starting_kit).
 - *2025.06* [Candidates of best paper (One of the Top 15 Papers), ICME, 2025](https://2025.ieeeicme.org/awards/)
 - *2024.10* [Distinguished Artifact Award, CCS, 2024](https://www.sigsac.org/ccs/CCS2024/program/awards.html)
