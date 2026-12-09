@@ -16,7 +16,19 @@ author_profile: true
 .pub-item .links a { margin-right: 8px; }
 </style>
 
+## 2027
+
+<div class="pub-item">
+<span class="venue">[USENIX Security]</span> <span class="title">Checkerboard: Closed-Form and Data-Independent Trigger Design for Clean-Label Backdoor Attacks</span><br>
+<span class="authors">Yi Yang, Jinyang Huang, Binbin Liu, Feng-Qi Cui, Xiaokang Zhou, Haiming Jin, Zhi Liu, <strong>Jie Zhang</strong>, Meng Li</span>
+</div>
+
 ## 2026
+
+<div class="pub-item">
+<span class="venue">[TDSC]</span> <span class="title">Model Perceptual Hashing via Self-Calibrated Detection-Theoretic Quantization</span><br>
+<span class="authors">Haozhe Chen, <strong>Jie Zhang</strong>, Kejiang Chen, Jie Cui, Hong Zhong, Weiming Zhang, Nenghai Yu</span>
+</div>
 
 <div class="pub-item">
 <span class="venue">[Nature BME]</span> <span class="title">Re-timing Mortality Risk through Individualized Modeling of Lifespan Trajectories</span><br>

@@ -66,6 +66,14 @@ include:
   - files
 exclude:
   - docs
+  - resume_build
+  - "*.docx"
+  - "*.original.*"
+  - homepage_*.png
+  - homepage_*.jpg
+  - layout_*.png
+  - halo_*
+  - anthropic_*
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"

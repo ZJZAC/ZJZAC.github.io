@@ -37,11 +37,11 @@ I am currently the CEO and Principal Researcher at **SiliconProspect AI (硅基�
 My recent research interest mainly focuses on ***Trustworthy Infrastructure for AI & Agents*** — the three research pillars below form the research foundation of the agent security infrastructure we are building at [SiliconProspect AI (硅基守望)](https://siliconprospect.onrender.com/):
 
 - **🔍 Pre-deployment Evaluation**: [[TIP 2022]](#pub-poison-ink), [[AAAI 2023]](#pub-plg-mia),  [[MM 2023]](#pub-protego), [[AAAI 2024]](#pub-zeroday), [[AAAI 2024]](#pub-dfhl), [[AAAI 2024]](#pub-same), [[CCS 2024]](#pub-gendercare),  [[NeurIPS 2024]](#pub-art), [[Information Fusion 2024]](#pub-inffus), [[USENIX Security 2025]](#pub-ghost), [[NAACL 2025]](#pub-sanitization), [[USENIX Security 2025]](#pub-translators), [[TMM 2025]](#pub-deephash), [[CVPR 2025]](#pub-scenetap), [[S&P 2025]](#pub-camlopa), [[CCS 2025]](#pub-oedipus), [[USENIX Security 2025]](#pub-diffloc), [[NeurIPS 2025]](#pub-depthvanish), [[Agent4Science 2025]](#pub-blindspot), [[CIKM 2025]](#pub-dpgen), [[TIFS 2025]](#pub-ssd), [[AAAI 2026]](#pub-magic), [[NDSS 2026]](#pub-promptstealing), [[USENIX Security 2026]](#pub-memory), 
-[[TPAMI 2026]](#pub-mst), [[ACL 2026]](#pub-corba), [[ICML 2026]](#pub-searchwrong), [[ICML 2026]](#pub-objvanish), [[ICML 2026]](#pub-sdsf), [[USENIX Security 2026]](#pub-glitch), [[CCS 2026]](#pub-tokenbuncher), [[MM 2026]](#pub-beyondretrieval), [[EMNLP 2026]](#pub-intenttool), [[EMNLP 2026]](#pub-personaswitch), [[EMNLP 2026]](#pub-bpeaudit), [[NeurIPS 2026]](#pub-deceiveafc), [[NeurIPS 2026]](#pub-guiguardbench), [[NeurIPS 2026]](#pub-synbench) 
+[[TPAMI 2026]](#pub-mst), [[ACL 2026]](#pub-corba), [[ICML 2026]](#pub-searchwrong), [[ICML 2026]](#pub-objvanish), [[ICML 2026]](#pub-sdsf), [[USENIX Security 2026]](#pub-glitch), [[CCS 2026]](#pub-tokenbuncher), [[MM 2026]](#pub-beyondretrieval), [[EMNLP 2026]](#pub-intenttool), [[EMNLP 2026]](#pub-personaswitch), [[EMNLP 2026]](#pub-bpeaudit), [[NeurIPS 2026]](#pub-deceiveafc), [[NeurIPS 2026]](#pub-guiguardbench), [[NeurIPS 2026]](#pub-synbench), [[USENIX Security 2027]](#pub-checkerboard)
 
 - **🛡️ Runtime Monitoring**: [[AAAI 2021]](#pub-initiative), [[MM 2023]](#pub-ada3diff),  [[IJCAI 2024]](#pub-fedau), [[ICML 2024]](#pub-facialprivacy), [[MM 2024]](#pub-modelxray), [[NDSS 2025]](#pub-themis), [[AAAI 2025]](#pub-evolutionary), [[ICASSP 2025]](#pub-segue), [[TDSC 2025]](#pub-inferdpt), [[TOSEM 2025]](#pub-jailguard), [[ICML 2025]](#pub-eraseanything), [[ICML 2025]](#pub-cowpox), [[CCS 2025]](#pub-safeguider), [[NeurIPS 2026]](#pub-sparsejunction)
 
-- **🧭 Post-incident Forensics**: [[AAAI 2020]](#pub-mwipn), [[NeurIPS 2020]](#pub-passport), [[MM 2020]](#pub-reversible), [[TPAMI 2021]](#pub-deepip), [[AAAI 2022]](#pub-provenance),  [[TAI 2023]](#pub-mac), [[Springer Book]](#pub-book), [[AAAI 2023]](#pub-dear), [[AAAI 2023]](#pub-autostegafont), [[TKDE 2023]](#pub-dbwm), [[TPAMI 2024]](#pub-scwm), [[NDSS 2024]](#pub-timbre), [[ICML 2024]](#pub-aqualora), [[ECCV 2024]](#pub-robustwide), [[S&P 2025]](#pub-siren), [[TIFS 2025]](#pub-knowledgeinjection), [[ICLR 2025]](#pub-videoshield), [[ICME 2025]](#pub-wmupdating), [[ICME 2025]](#pub-aparecium), [[TDSC 2025]](#pub-glyph), [[TPAMI 2025]](#pub-facetracer), [[NeurIPS 2025]](#pub-maskwm), [[Information Science 2025]](#pub-deepfakeforensics), [[NeurIPS 2026]](#pub-trace), [[NeurIPS 2026]](#pub-monitoringprimitive) 
+- **🧭 Post-incident Forensics**: [[AAAI 2020]](#pub-mwipn), [[NeurIPS 2020]](#pub-passport), [[MM 2020]](#pub-reversible), [[TPAMI 2021]](#pub-deepip), [[AAAI 2022]](#pub-provenance),  [[TAI 2023]](#pub-mac), [[Springer Book]](#pub-book), [[AAAI 2023]](#pub-dear), [[AAAI 2023]](#pub-autostegafont), [[TKDE 2023]](#pub-dbwm), [[TPAMI 2024]](#pub-scwm), [[NDSS 2024]](#pub-timbre), [[ICML 2024]](#pub-aqualora), [[ECCV 2024]](#pub-robustwide), [[S&P 2025]](#pub-siren), [[TIFS 2025]](#pub-knowledgeinjection), [[ICLR 2025]](#pub-videoshield), [[ICME 2025]](#pub-wmupdating), [[ICME 2025]](#pub-aparecium), [[TDSC 2025]](#pub-glyph), [[TPAMI 2025]](#pub-facetracer), [[NeurIPS 2025]](#pub-maskwm), [[Information Science 2025]](#pub-deepfakeforensics), [[NeurIPS 2026]](#pub-trace), [[NeurIPS 2026]](#pub-monitoringprimitive), [[TDSC 2026]](#pub-perceptualhashing)
 
 Others
 - **Affective Computing**: [[MM 2024]](#pub-facialpulse), [[CVPR 2025]](#pub-avfmae), [[MM 2025]](#pub-heterogeneity), [[TIFS 2026]](#pub-trustdfer)
@@ -83,6 +83,8 @@ Others
 </style>
 
 <ul id="news-list" style="list-style-type: none; padding-left: 0;">
+<li class="news-item">- <em>2026.11</em>: &nbsp;🎉🎉 One paper is accepted to IEEE Transactions on Dependable and Secure Computing (TDSC). Congrats to Haozhe Chen!</li>
+<li class="news-item">- <em>2026.11</em>: &nbsp;🎉🎉 One paper is accepted to USENIX Security 2027. Congrats to Yi Yang!</li>
 <li class="news-item">- <em>2026.09</em>: &nbsp;🎉🎉 One paper is accepted to <span style="color: red;"><strong>Nature Biomedical Engineering</strong></span>. Congrats to Ting Xu!</li>
 <li class="news-item">- <em>2026.09</em>: &nbsp;🎉🎉 Six papers are accepted to NeurIPS 2026 (3 in Main Track with one <span style="color: red;"><strong>Spotlight</strong></span>, 1 in Position Paper Track, and 2 in Evaluations & Datasets Track). Congrats to Runyi Hu, Haoran Ou, Jiale Meng, Toluwani Aremu, Yanxi Wang, and Yidan Sun!</li>
 <li class="news-item">- <em>2026.09</em>: &nbsp;🎉🎉 One paper is accepted to TMLR. Congrats to Lianyu Hu!</li>
@@ -157,15 +159,11 @@ Others
 
 - **[AI治理升维：智能决定走多远，信任决定走多近](https://www.toutiao.com/article/7672590514301960742/)** — Interviewed by [China Economic Times (中国经济时报)](https://www.toutiao.com/article/7672590514301960742/) on AI governance and trust infrastructure, as Co-founder & CEO of SiliconProspect AI, 2026
 
-# 📝 Selected Preprints 
+# 📝 Publications
 
-- [A comprehensive survey in llm (-agent) full stack safety: Data, training and deployment](https://arxiv.org/pdf/2504.15585?)
-- [Reinforcement learning enhanced llms: A survey](https://arxiv.org/pdf/2412.10400)
+- <span id="pub-checkerboard"></span>Yi Yang, Jinyang Huang, Binbin Liu, Feng-Qi Cui, Xiaokang Zhou, Haiming Jin, Zhi Liu, **Jie Zhang**, Meng Li, **Checkerboard: Closed-Form and Data-Independent Trigger Design for Clean-Label Backdoor Attacks**, USENIX Security Symposium, 2027
 
-
-
-
-# 📝 Publications 
+- <span id="pub-perceptualhashing"></span>Haozhe Chen, **Jie Zhang**, Kejiang Chen, Jie Cui, Hong Zhong, Weiming Zhang, Nenghai Yu, **Model Perceptual Hashing via Self-Calibrated Detection-Theoretic Quantization**, IEEE Transactions on Dependable and Secure Computing (TDSC), 2026
 
 - <span id="pub-lifespan"></span>Ting Xu, QingSheng Peng, Hengtong Li, Meng Wang, **Jie Zhang**, Marco Yu, Crystal Chun Yuen Chong, Cancan Xue, Xiayin Zhang, Hongyu He, Emily Chew, Mukharram Bikbov, Gyulli Kazakbaeva, Jost Jonas, Huazhu Fu, Dianbo Liu, Ching-Yu Cheng, **Re-timing Mortality Risk through Individualized Modeling of Lifespan Trajectories**, <span style="color: red;"><strong>Nature Biomedical Engineering</strong></span>, 2026
 
