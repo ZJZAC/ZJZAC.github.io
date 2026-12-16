@@ -1,31 +1,14 @@
-# main links links
+# main links
 main:
-  - title: "About Me"
+  - title: "About"
     url: "/#about-me"
-
-  - title: "News"
-    url: "/#-news"
-
-  - title: "Media"
-    url: "/#-media"
-
+  - title: "Research"
+    url: "/#research"
   - title: "Publications"
     url: "/#-publications"
-
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
-
-  - title: "Educations"
-    url: "/#-educations"
-
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Useful Tools"
-    url: "/#-useful-tools"
-
-  - title: "Internships"
-    url: "/#-internships"
-
+  - title: "News"
+    url: "/#-news"
+  - title: "Media"
+    url: "/#-media"
   - title: "CV"
     url: "/#-cv"

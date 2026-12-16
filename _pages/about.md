@@ -2,7 +2,8 @@
 permalink: /
 title: ""
 excerpt: ""
-author_profile: true
+author_profile: false
+body_class: home-brand
 redirect_from: 
   - /about/
   - /about.html
@@ -15,26 +16,30 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<div class="hero-banner">
-  <div class="hero-title">Hi, I'm <span class="hero-name">Jie Zhang (张杰)</span></div>
-  <div class="hero-subtitle">
-    <span id="hero-typing" data-phrases='["CEO @ SiliconProspect AI (硅基守望)", "Trustworthy AI Researcher", "World&#39;s Top 2% Scientists · 2025 &amp; 2026", "85+ Publications @ Top Venues", "Nature Biomedical Engineering 2026", "Spotlight @ NeurIPS 2026", "Champion @ ECCV 2026 LifeGenIP Challenge", "Distinguished Artifact Award @ CCS 2024", "Spotlight @ 1st Agent4Science 2025"]'></span><span class="hero-cursor">|</span>
+<section class="brand-hero" aria-labelledby="brand-title">
+  <div class="brand-hero__content">
+    <h1 id="brand-title">Understanding AI.<br>Trusting AI.<br><span>Embracing AI.</span></h1>
+    <p class="brand-subtitle">CEO &amp; Principal Researcher at <a class="brand-company-link" href="https://www.siliconprospect.com/" target="_blank" rel="noopener noreferrer">SiliconProspect AI（硅基守望）↗</a><br>Building trustworthy infrastructure for AI and autonomous agents.</p>
+    <div class="brand-actions"><a class="brand-button brand-button--primary" href="#research">Explore research</a><a class="brand-button" href="#about-me">About me ↗</a></div>
   </div>
-</div>
+  <div class="brand-proof"><span><strong>85+</strong> Publications</span><span><strong>2×</strong> World’s Top 2% Scientists</span><span><strong>2025–26</strong> Single-Year Impact</span></div>
+</section>
+
+<section class="brand-research" id="research" aria-label="Research focus">
+  <div class="brand-section-head"><p>Research focus</p><h2>One connected security lifecycle</h2><span>Understanding, trusting, and embracing AI through research that turns risk into evidence.</span></div>
+  <div class="brand-card-grid">
+    <a class="brand-card" href="#research-index"><small>01 / EVALUATION</small><h3>Pre-deployment Evaluation</h3><p>See the risk before it ships. Make vulnerabilities measurable, visible, and actionable.</p><span>View publications ↗</span></a>
+    <a class="brand-card" href="#research-index"><small>02 / MONITORING</small><h3>Runtime Monitoring</h3><p>Build trust through continuous oversight while models and agents operate.</p><span>View publications ↗</span></a>
+    <a class="brand-card" href="#research-index"><small>03 / FORENSICS</small><h3>Post-incident Forensics</h3><p>Trace provenance and establish accountability when incidents occur.</p><span>View publications ↗</span></a>
+  </div>
+</section>
 
 <span class='anchor' id='about-me'></span>
 
 I am currently the CEO and Principal Researcher at **SiliconProspect AI (硅基守望)**, an AI startup I co-founded, dedicated to ***Understanding AI, Trusting AI, and Embracing AI***. Before that, I was a Principal Investigator, Innovation Lead, and Research Scientist at A*STAR Centre for Frontier AI Research ([CFAR](https://www.a-star.edu.sg/cfar)), working with [**Prof. Ivor Tsang**](https://www.a-star.edu.sg/cfar/about-cfar/management/prof-ivor-tsang), and a Research Fellow at Nanyang Technological University, working with [**Prof. Tianwei Zhang**](https://personal.ntu.edu.sg/tianwei.zhang/) and [**Prof. Yang Liu**](https://personal.ntu.edu.sg/yangliu/). Besides, I worked with [**Prof. Florian Kerschbaum**](https://cs.uwaterloo.ca/~fkerschb/) (from University of Waterloo).  I received my Ph.D. degree with honors in School of Cyber Science and Technology from University of Science and Technology of China (USTC) in 2022, advised by [**Prof. Nenghai Yu**](https://scholar.google.com/citations?user=7620QAMAAAAJ&hl=zh-CN), [**Prof. Weiming Zhang**](https://scholar.google.com/citations?user=eTCfl6cAAAAJ&hl=zh-CN), and **Prof. Huamin Feng**. I also very luckily collaborated closely with [**Prof. Qing Guo**](https://tsingqguo.github.io/) (at Nankai University), [**Dr. Dongdong Chen**](https://www.dongdongchen.bid/) (at Microsoft GenAI) and [**Prof. Jing Liao**](https://www.cityu.edu.hk/stfprofile/jingliao.htm) (at City University of Hong Kong). 
 
-<details markdown="1">
-<summary><strong>🔬 My Research Interests: Trustworthy Infrastructure for AI & Agents (click to expand)</strong></summary>
-
-<div style="text-align: center;">
-    <img src="/images/Research_focus_v2.png" alt="Research Interest" width="70%">
-</div>
-
-
-My recent research interest mainly focuses on ***Trustworthy Infrastructure for AI & Agents*** — the three research pillars below form the research foundation of the agent security infrastructure we are building at [SiliconProspect AI (硅基守望)](https://siliconprospect.onrender.com/):
+<details markdown="1" id="research-index">
+<summary><strong>Browse publications by research area (click to expand)</strong></summary>
 
 - **🔍 Pre-deployment Evaluation**: [[TIP 2022]](#pub-poison-ink), [[AAAI 2023]](#pub-plg-mia),  [[MM 2023]](#pub-protego), [[AAAI 2024]](#pub-zeroday), [[AAAI 2024]](#pub-dfhl), [[AAAI 2024]](#pub-same), [[CCS 2024]](#pub-gendercare),  [[NeurIPS 2024]](#pub-art), [[Information Fusion 2024]](#pub-inffus), [[USENIX Security 2025]](#pub-ghost), [[NAACL 2025]](#pub-sanitization), [[USENIX Security 2025]](#pub-translators), [[TMM 2025]](#pub-deephash), [[CVPR 2025]](#pub-scenetap), [[S&P 2025]](#pub-camlopa), [[CCS 2025]](#pub-oedipus), [[USENIX Security 2025]](#pub-diffloc), [[NeurIPS 2025]](#pub-depthvanish), [[Agent4Science 2025]](#pub-blindspot), [[CIKM 2025]](#pub-dpgen), [[TIFS 2025]](#pub-ssd), [[AAAI 2026]](#pub-magic), [[NDSS 2026]](#pub-promptstealing), [[USENIX Security 2026]](#pub-memory), 
 [[TPAMI 2026]](#pub-mst), [[ACL 2026]](#pub-corba), [[ICML 2026]](#pub-searchwrong), [[ICML 2026]](#pub-objvanish), [[ICML 2026]](#pub-sdsf), [[USENIX Security 2026]](#pub-glitch), [[CCS 2026]](#pub-tokenbuncher), [[MM 2026]](#pub-beyondretrieval), [[EMNLP 2026]](#pub-intenttool), [[EMNLP 2026]](#pub-personaswitch), [[EMNLP 2026]](#pub-bpeaudit), [[NeurIPS 2026]](#pub-deceiveafc), [[NeurIPS 2026]](#pub-guiguardbench), [[NeurIPS 2026]](#pub-synbench), [[USENIX Security 2027]](#pub-checkerboard)
@@ -55,7 +60,7 @@ Others
 
 
 
-# 🔥 News
+<h1 id="-news" class="brand-longform-title" data-kicker="Latest updates">News</h1>
 
 <style>
 .news-item {
@@ -155,11 +160,11 @@ Others
 
 
 
-# 📺 Media
+<h1 id="-media" class="brand-longform-title" data-kicker="Press &amp; interviews">Media</h1>
 
 - **[AI治理升维：智能决定走多远，信任决定走多近](https://www.toutiao.com/article/7672590514301960742/)** — Interviewed by [China Economic Times (中国经济时报)](https://www.toutiao.com/article/7672590514301960742/) on AI governance and trust infrastructure, as Co-founder & CEO of SiliconProspect AI, 2026
 
-# 📝 Publications
+<h1 id="-publications" class="brand-longform-title" data-kicker="Research output">Publications</h1>
 
 - <span id="pub-checkerboard"></span>Yi Yang, Jinyang Huang, Binbin Liu, Feng-Qi Cui, Xiaokang Zhou, Haiming Jin, Zhi Liu, **Jie Zhang**, Meng Li, **Checkerboard: Closed-Form and Data-Independent Trigger Design for Clean-Label Backdoor Attacks**, USENIX Security Symposium, 2027
 
@@ -341,8 +346,9 @@ Others
 
 - <span id="pub-mwipn"></span>**Jie Zhang**, Dongdong Chen, Jing Liao, Han Fang, Weiming Zhang, Wenbo Zhou, Hao Cui, Nenghai Yu, **Model Watermarking for Image Processing Networks**, AAAI Conference on Artificial Intelligence (AAAI), 2020 [[Paper]](https://arxiv.org/pdf/2002.11088.pdf) [[Code]](https://github.com/ZJZAC/Deep-Model-Watermarking)
 
+<div class="publications-more"><a href="/publications/">Explore all publications ↗</a></div>
 
-# 🎖 Honors and Awards
+<h1 id="-honors-and-awards" class="brand-longform-title" data-kicker="Recognition">Honors and Awards</h1>
 - *2025 & 2026* [World's Top 2% Scientists (Single-Year Impact)](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw), Stanford University & Elsevier, for two consecutive years (Subfield: Artificial Intelligence & Image Processing, Top 1%).
 - *2026.08* 🏅 Champion (1st Place) of both the Preliminary (Phase 1, white-box) and Final (Phase 2, overall) phases, [LifeGenIP Challenge: Unlearnable Videos against Diffusion-based Customization @ ECCV 2026](https://github.com/tmllab/ECCV26_LifeGenIP_starting_kit).
 - *2025.06* [Candidates of best paper (One of the Top 15 Papers), ICME, 2025](https://2025.ieeeicme.org/awards/)
@@ -350,11 +356,11 @@ Others
 - *2021.12* National Scholarship for Doctoral Students, China. 
 - *2020.12* Cyberspace Science Scholarship (funded by Academician Xiaomo Wang), China. 
 
-# 📖 Educations
+<h1 id="-educations" class="brand-longform-title" data-kicker="Background">Education</h1>
 - *2017.09 - 2022.06*, PhD of Cyber Science, University of Science and Technology of China. 
 - *2013.09 - 2017.06*, Bachelor of Electrical Engineering and Automation, China University of Geosciences (Beijing).
 
-# 💬 Invited Talks
+<h1 id="-invited-talks" class="brand-longform-title" data-kicker="Speaking">Invited Talks</h1>
 - *2025.08*, Advancing Trustworthy and Responsible AI, to National AI Research Lab, KAIST \| [\[slide\]](talks\KAIST.pdf)
 - *2025.03*, Building Trustworthy Text-to-Image Models: Risks, Defenses, and Forensics, at IMDA \| [\[slide\]](talks\IMDA.pdf)
 - *2025.02*, Recent LLM Tendency, at CFAR, A*STAR \| [\[slide\]](talks\LLM_tendency.pdf)
@@ -363,17 +369,17 @@ Others
 - *2023.11*, IP Protection on Deep Models and Data, at Shanghai Jiao Tong University \| [\[poster\]](talks\sjtu.jpg)
 - *2023.09*, Model IP Protection, at University of Science and Technology of China  \| [\[slide\]](talks/IP_ustc.pptx)
 
-# 🧰 Useful Tools
+<h1 id="-useful-tools" class="brand-longform-title" data-kicker="Resources">Useful Tools</h1>
 - [Survey on IP protection for AI models](https://github.com/ZJZAC/awesome-deep-model-IP-protection)
 - [Reinforcement Learning Enhanced LLMs: A Survey](https://github.com/ShuheWang1998/Reinforcement-Learning-Enhanced-LLMs-A-Survey)
 - [Unlocking the Mysteries of OpenAI o1: A Survey of the Reasoning Abilities of Large Language Models](https://github.com/ShuheSH/A-Survey-of-the-Reasoning-Abilities-of-LLMs)
 - Selected Projects: [[**SafeGuider**]](https://academic-page.github.io/SafeGuider/), [[**GenderCARE**]](https://academic-page.github.io/GenderCARE/), [[**Timbre Watermarking**]](https://timbrewatermarking.github.io/index.html), [[**EraseAnything**]](https://tomguluson92.github.io/projects/eraseanything/)
 
-# 💻 Internships
+<h1 id="-internships" class="brand-longform-title" data-kicker="Experience">Internships</h1>
 - *2019.06 - 2019.08*, [Pvmed Research](https://www.pvmedtech.com/en/), China.
 
 
-# 📑 CV 
+<h1 id="-cv" class="brand-longform-title" data-kicker="Documents">CV</h1>
 <!-- [pdf](cv/ZJ_resume.pdf) -->
 - [CV](cv/ZJ_CV_tiny.pdf)
 <!-- - [CV-full](cv/ZJ_CV.pdf) -->
