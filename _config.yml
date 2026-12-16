@@ -74,9 +74,6 @@ exclude:
   - layout_*.png
   - halo_*
   - anthropic_*
-  - brand_*.png
-  - siliconprospect_*.png
-  - capture_brand_mobile.mjs
   - google_scholar_crawler
   - "*.sublime-project"
   - "*.sublime-workspace"
