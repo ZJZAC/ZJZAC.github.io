@@ -1,0 +1,91 @@
+/* OpenAI-inspired typography: generous size, calm weight and clear rhythm. */
+body.home-brand {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -.005em;
+}
+.home-brand #main,
+.home-brand .masthead__inner-wrap { box-sizing: border-box; }
+.home-brand .greedy-nav a { font-size: 15px; font-weight: 450; }
+.home-brand .greedy-nav .masthead__menu-item--contact a { font-size: 14px; font-weight: 550; }
+.brand-wordmark { font-size: 14px; font-weight: 600; }
+.brand-hero__content { width: 100%; }
+.brand-hero h1 {
+  font-size: clamp(64px,6.7vw,96px);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -.045em;
+}
+.home-brand .brand-subtitle {
+  max-width: 700px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.brand-button { min-height: 48px; padding: 0 23px; font-size: 15px; font-weight: 500; }
+.brand-proof { font-size: 12px; font-weight: 400; }
+.brand-proof strong { font-size: 18px; font-weight: 500; }
+.brand-section-head p { font-size: 12px; font-weight: 600; letter-spacing: .13em; }
+.brand-section-head h2 {
+  font-size: clamp(36px,4.2vw,56px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -.04em;
+}
+.home-brand .brand-section-head > span { max-width: 660px; font-size: 17px; line-height: 1.7; }
+.brand-card small { font-size: 11px; font-weight: 500; }
+.brand-card h3 { font-size: 24px; font-weight: 500; line-height: 1.3; }
+.home-brand .brand-card p { font-size: 17px; font-weight: 400; line-height: 1.65; }
+.brand-card > span { font-size: 14px; font-weight: 500; }
+.home-brand .page__content > p,
+.home-brand .page__content > details,
+.home-brand .page__content > ul {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+.home-brand .page__content > p { max-width: 75ch; }
+.home-brand .page__content > h1.brand-longform-title {
+  font-size: clamp(36px,4.2vw,56px);
+  font-weight: 500;
+  line-height: 1.18;
+}
+.home-brand .page__content > h1.brand-longform-title::before { font-size: 12px; font-weight: 600; }
+.home-brand .page__content > h1 + ul > li { font-size: 17px; line-height: 1.7; }
+.home-brand .page__content > details summary { font-size: 17px; font-weight: 450; }
+.home-brand .page__content > details summary strong { font-weight: 550; }
+.home-brand .publications-more a { font-size: 15px; font-weight: 500; }
+.home-brand #news-list .news-item { font-size: 16px; line-height: 1.75; }
+.home-brand .page__content > h1#-publications + ul > li::before { font-size: 12px; }
+@media (max-width: 900px) {
+  .home-brand .greedy-nav a { font-size: 13px; }
+}
+@media (max-width: 700px) {
+  .brand-hero { padding-right: 20px; padding-left: 20px; }
+  .brand-hero h1 { font-size: clamp(40px,10.8vw,54px); letter-spacing: -.04em; }
+  .home-brand .brand-subtitle { font-size: 16px; line-height: 1.7; }
+  .brand-button { font-size: 14px; }
+  .brand-proof {
+    width: 100%;
+    gap: 8px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: normal;
+  }
+  .brand-proof > span { flex: 1; text-align: center; }
+  .brand-proof strong { font-size: 17px; }
+  .brand-card small { font-size: 12px; }
+  .brand-section-head h2,
+  .home-brand .page__content > h1.brand-longform-title { font-size: 32px; }
+  .brand-card h3 { font-size: 22px; }
+  .home-brand .brand-card p,
+  .home-brand .page__content > p,
+  .home-brand .page__content > details,
+  .home-brand .page__content > ul,
+  .home-brand .page__content > h1 + ul > li,
+  .home-brand .page__content > details summary,
+  .home-brand #news-list .news-item { font-size: 16px; }
+}

@@ -26,7 +26,7 @@
       </article>
     </div>
 
-    <!-- {% include scripts.html %} -->
+    {% if page.body_class contains "home-brand" %}{% include site-footer.html %}{% endif %}
     {% include scripts.html %}
 
     <!-- Add this for LiveReload in development mode -->

@@ -1,6 +1,6 @@
-{% unless page.body_class contains "home-brand" %}<script src="assets/js/main.min.js"></script>{% endunless %}
-<script src="assets/js/animations.js"></script>
-<script src="assets/js/hero.js"></script>
+{% unless page.body_class contains "home-brand" %}<script src="/assets/js/main.min.js"></script>{% endunless %}
+<script src="/assets/js/animations.js"></script>
+<script src="/assets/js/hero.js?v=2"></script>
 
 {% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}
+{% unless page.body_class contains "home-brand" %}{% include fetch_google_scholar_stats.html %}{% endunless %}

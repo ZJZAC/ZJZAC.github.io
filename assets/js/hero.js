@@ -90,25 +90,94 @@
     nums.forEach(function (el) { observer.observe(el); });
   }
 
-  /* ---------- Spotlight cursor ---------- */
-  function setupSpotlight() {
-    if (reduced) return;
-    var el = document.createElement("div");
-    el.id = "spotlight";
-    document.body.appendChild(el);
-    var raf = null;
-    window.addEventListener("mousemove", function (e) {
-      if (raf) return;
-      raf = requestAnimationFrame(function () {
-        el.style.setProperty("--mx", e.clientX + "px");
-        el.style.setProperty("--my", e.clientY + "px");
-        raf = null;
+  /* ---------- Stardust that follows the pointer ---------- */
+  function setupStardust() {
+    if (reduced || !window.matchMedia("(pointer: fine)").matches) return;
+    var canvas = document.createElement("canvas");
+    canvas.id = "stardust";
+    canvas.setAttribute("aria-hidden", "true");
+    canvas.style.cssText = "position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30;mix-blend-mode:screen";
+    document.body.appendChild(canvas);
+    var ctx = canvas.getContext("2d");
+    var COLORS = ["236,237,248", "201,191,240", "167,128,255"]; // moon white, lilac, violet
+    var MAX = 220, stars = [], last = null, carry = 0, raf = null, prev = 0;
+
+    function resize() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(window.innerWidth * dpr);
+      canvas.height = Math.round(window.innerHeight * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function add(x, y, dx, dy) {
+      var bright = Math.random() < 0.12;           // a few four-point stars among fine dust
+      var angle = Math.random() * Math.PI * 2;
+      var spread = Math.pow(Math.random(), 1.6) * (bright ? 20 : 34);
+      stars.push({
+        x: x + Math.cos(angle) * spread, y: y + Math.sin(angle) * spread,
+        vx: dx * 0.5 + (Math.random() - 0.5) * 14, vy: dy * 0.5 + (Math.random() - 0.5) * 14 + 5,
+        r: bright ? 0.8 + Math.random() * 0.6 : 0.3 + Math.random() * 0.5,
+        age: 0, life: bright ? 1.2 + Math.random() * 0.9 : 0.8 + Math.random() * 1.1,
+        phase: Math.random() * 6.3, bright: bright,
+        color: COLORS[Math.floor(Math.random() * COLORS.length)]
       });
-    });
-    document.documentElement.addEventListener("mouseleave", function () {
-      el.style.setProperty("--mx", "-500px");
-      el.style.setProperty("--my", "-500px");
-    });
+      if (stars.length > MAX) stars.shift();
+    }
+
+    function draw(s) {
+      var t = s.age / s.life;
+      var a = Math.min(1, t * 8) * Math.pow(1 - t, 1.4) * (0.75 + 0.25 * Math.sin(s.phase + s.age * 9));
+      if (s.bright) {
+        var halo = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 7);
+        halo.addColorStop(0, "rgba(156,114,255," + (a * 0.45).toFixed(3) + ")");
+        halo.addColorStop(1, "rgba(156,114,255,0)");
+        ctx.fillStyle = halo;
+        ctx.fillRect(s.x - s.r * 7, s.y - s.r * 7, s.r * 14, s.r * 14);
+        var L = s.r * 5.5, w = s.r * 0.42;
+        ctx.fillStyle = "rgba(" + s.color + "," + a.toFixed(3) + ")";
+        ctx.beginPath();
+        ctx.moveTo(s.x, s.y - L); ctx.lineTo(s.x + w, s.y - w); ctx.lineTo(s.x + L, s.y); ctx.lineTo(s.x + w, s.y + w);
+        ctx.lineTo(s.x, s.y + L); ctx.lineTo(s.x - w, s.y + w); ctx.lineTo(s.x - L, s.y); ctx.lineTo(s.x - w, s.y - w);
+        ctx.fill();
+      }
+      ctx.fillStyle = "rgba(" + s.color + "," + a.toFixed(3) + ")";
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function frame(now) {
+      var dt = Math.min(0.05, (now - prev) / 1000);
+      prev = now;
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      stars = stars.filter(function (s) { return (s.age += dt) < s.life; });
+      stars.forEach(function (s) {
+        s.vx *= 1 - 1.6 * dt; s.vy *= 1 - 1.6 * dt;
+        s.x += s.vx * dt; s.y += s.vy * dt;
+        draw(s);
+      });
+      raf = stars.length ? requestAnimationFrame(frame) : null; // idle when nothing is on screen
+    }
+
+    window.addEventListener("pointermove", function (e) {
+      if (e.pointerType === "touch") return;
+      var p = { x: e.clientX, y: e.clientY };
+      if (last) {
+        var dx = p.x - last.x, dy = p.y - last.y, dist = Math.hypot(dx, dy);
+        carry += Math.min(dist, 260) / 9;          // one star per 9px travelled
+        var n = Math.floor(carry);
+        carry -= n;
+        for (var i = 0; i < n; i++) {
+          var k = Math.random();
+          add(last.x + dx * k, last.y + dy * k, Math.max(-60, Math.min(60, dx)), Math.max(-60, Math.min(60, dy)));
+        }
+      }
+      last = p;
+      if (!raf && stars.length) { prev = performance.now(); raf = requestAnimationFrame(frame); }
+    }, { passive: true });
+    document.documentElement.addEventListener("mouseleave", function () { last = null; });
+    window.addEventListener("resize", resize);
+    resize();
   }
 
   /* ---------- Letter-by-letter reveal of hero name ---------- */
@@ -188,10 +257,19 @@
     });
   }
 
+  /* ---------- External links open in a new tab ---------- */
+  function setupExternalLinks() {
+    document.querySelectorAll('a[href^="http"], a[href*="/pdf/"], a[href*="talks"], a[href^="cv/"]').forEach(function (a) {
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+    });
+  }
+
   function init() {
+    setupExternalLinks();
     setupTyping();
     setupCounters();
-    setupSpotlight();
+    setupStardust();
     setupLetterReveal();
     setupReadingProgress();
     setupNewsFade();
