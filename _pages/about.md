@@ -224,7 +224,7 @@ Others
 <section class="closing" id="contact" aria-label="Contact">
   <h2>Let’s work together</h2>
   <div class="closing-grid">
-    <div><h3>Research</h3><p>Collaborations, student projects, talks and reviewing.</p><a class="brand-button brand-button--primary" href="mailto:zjzacxt@gmail.com">zjzacxt@gmail.com</a></div>
+    <div><h3>Research</h3><p>Collaborations, student projects, talks and reviewing.</p><a class="brand-button brand-button--primary" href="mailto:zjzacxt@gmail.com">Email me ↗</a></div>
     <div><h3>Enterprise</h3><p>Evaluation, monitoring and forensics for models and agents, with SiliconProspect AI.</p><a class="brand-button" href="https://www.siliconprospect.com/">Visit SiliconProspect AI ↗</a></div>
   </div>
 </section>
