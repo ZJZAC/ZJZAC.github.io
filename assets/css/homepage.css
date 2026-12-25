@@ -20,6 +20,8 @@
 .closing { margin: 96px 0; padding: 64px 0 0; border-top: 1px solid var(--brand-line); }
 .home-brand .closing h2 { margin: 0 0 36px; color: var(--brand-text); font-size: clamp(32px,4.2vw,56px); font-weight: 500; letter-spacing: -.04em; }
 .closing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.home-brand .brand-section-head { max-width: none; }
+.home-brand .brand-section-head h2 { text-wrap: balance; }
 .closing-grid > div { display: flex; flex-direction: column; align-items: flex-start; }
 .closing-grid .brand-button { margin-top: auto; }
 .home-brand .closing h3 { margin: 0 0 8px; color: var(--brand-text); font-size: 24px; font-weight: 500; }
