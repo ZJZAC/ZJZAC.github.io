@@ -17,8 +17,23 @@ body_class: home-brand
 <details class="pub-year-group" open>
 <summary><h2 id="y2027">2027</h2><span class="pub-count"></span></summary>
 
+<div class="pub-item" id="pub-modelstell" data-area="monitoring">
+<span class="venue">[ICLR]</span> <span class="title"><a href="https://arxiv.org/pdf/2608.17829">The Model’s Tell: Measuring Context-Leakage Attack Signals with Behavior Gauges</a></span><br>
+<span class="authors">Maosen Zhang, Jianshuo Dong, Boting Lu, Wenyue Li, Xiaoping Zhang, Tianwei Zhang, <strong>Jie Zhang</strong>, Han Qiu</span>
+</div>
+
+<div class="pub-item" id="pub-lethe" data-area="monitoring">
+<span class="venue">[ICLR]</span> <span class="title"><a href="https://arxiv.org/pdf/2610.13333">LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse</a></span><br>
+<span class="authors">Boheng Li, Yueming Xing, Yiming Li, <strong>Jie Zhang</strong>, Tianwei Zhang</span>
+</div>
+
+<div class="pub-item" id="pub-memghost" data-area="evaluation">
+<span class="venue">[ICLR]</span> <span class="title"><a href="https://arxiv.org/pdf/2607.05189">MemGhost: Stealthy Memory Injection in Persistent Personal Agents</a></span><br>
+<span class="authors">Yechao Zhang, Shiqian Zhao, Jiawen Zhang, <strong>Jie Zhang</strong>, Gelei Deng, Xiaogeng Liu, Chaowei Xiao, Tianwei Zhang</span>
+</div>
+
 <div class="pub-item" id="pub-checkerboard" data-area="evaluation">
-<span class="venue">[USENIX Security]</span> <span class="title">Checkerboard: Closed-Form and Data-Independent Trigger Design for Clean-Label Backdoor Attacks</span><br>
+<span class="venue">[USENIX Security]</span> <span class="title"><a href="https://arxiv.org/pdf/2605.01298">Checkerboard: Closed-Form and Data-Independent Trigger Design for Clean-Label Backdoor Attacks</a></span><br>
 <span class="authors">Yi Yang, Jinyang Huang, Binbin Liu, Feng-Qi Cui, Xiaokang Zhou, Haiming Jin, Zhi Liu, <strong>Jie Zhang</strong>, Meng Li</span>
 </div>
 </details>
